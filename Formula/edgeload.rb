@@ -1,36 +1,36 @@
 class Edgeload < Formula
   desc "Load testing from your computer or distributed over several regions"
   homepage "https://edgeload.udus.dev"
-  version "0.10.3"
+  version "0.11.0"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/udus122/edgeload/releases/download/v0.10.3"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "8f6f3765d70cd4ba7e458d6858630dcf8e7455ab0aa445f8ca01fe6756fc38bd"
-    sha256 cellar: :any_skip_relocation, sonoma: "4cb05a4b443921a6336ba7cb0c12083c137bb31904cd497f7ecbf5a4866ada75"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "2241d5fabfa3b2a4bcd59db2408bf0e0b07333f839ba9ab34681f3f01e173eae"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "6aa85abb6a4027c777d0943f2725f0bfe5a6adddef8accd0b75d60d8d22edc95"
+    root_url "https://github.com/udus122/edgeload/releases/download/v0.11.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "8f962ef967ff74fc402b0783cfbdcc84ea4500eba620284c0588f9805c13da7f"
+    sha256 cellar: :any_skip_relocation, sonoma: "4d0d6c91ee70791e956e4319a29463dbadf13958799424a4082f7eb14998fc50"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "1a1cf31edb1c30cbe69d4540413c900ffbe363896bef747c578a9d6c55e9c004"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "b9882780d50f6f2cc064065516bdc79ccc232094022d57fc7ac66262be15175c"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/udus122/edgeload/releases/download/v0.10.3/edgeload-darwin-arm64.tar.gz"
-      sha256 "b078586ede71c2427e058515f238f8a1596ade22bb4662352bbfd378ca03b46b"
+      url "https://github.com/udus122/edgeload/releases/download/v0.11.0/edgeload-darwin-arm64.tar.gz"
+      sha256 "66b78bf0e3d42a504fe1a64c90bd1dd94f528ff95fad4d095c885dafc2c95d3a"
     end
     on_intel do
-      url "https://github.com/udus122/edgeload/releases/download/v0.10.3/edgeload-darwin-x64.tar.gz"
-      sha256 "50880bfa157c89f0710a5f2a1a16c7c8210829ccc3cf04607e5dfcb2c5cf67e7"
+      url "https://github.com/udus122/edgeload/releases/download/v0.11.0/edgeload-darwin-x64.tar.gz"
+      sha256 "cd6e86a54976265752a6cb440578add64fb415a3feb72342c5d01173174250e2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udus122/edgeload/releases/download/v0.10.3/edgeload-linux-arm64.tar.gz"
-      sha256 "9036885cd244089ac4b319dc45540c6f7e5162c010114077cf2a0c8a019916da"
+      url "https://github.com/udus122/edgeload/releases/download/v0.11.0/edgeload-linux-arm64.tar.gz"
+      sha256 "aa6fe45b08d764a619721a2568569f013f8bfead67fb3cd8e9ea19950dec277f"
     end
     on_intel do
-      url "https://github.com/udus122/edgeload/releases/download/v0.10.3/edgeload-linux-x64.tar.gz"
-      sha256 "502b8ff60fe9bc4c4b07ee9f54d7f46ce10ee25318afc1a7bff0a8a4b3b15c63"
+      url "https://github.com/udus122/edgeload/releases/download/v0.11.0/edgeload-linux-x64.tar.gz"
+      sha256 "27047b51beb4843a61dab1edcae29c8ebf053510b4868aa8a067b1e5ccd3ebed"
     end
   end
 
